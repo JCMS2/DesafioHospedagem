@@ -1,0 +1,15 @@
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\bin\Debug\net8.0\ProjetoDoisHospedagem.exe
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\bin\Debug\net8.0\ProjetoDoisHospedagem.deps.json
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\bin\Debug\net8.0\ProjetoDoisHospedagem.runtimeconfig.json
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\bin\Debug\net8.0\ProjetoDoisHospedagem.dll
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\bin\Debug\net8.0\ProjetoDoisHospedagem.pdb
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\obj\Debug\net8.0\ProjetoDoisHospedagem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\obj\Debug\net8.0\ProjetoDoisHospedagem.AssemblyInfoInputs.cache
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\obj\Debug\net8.0\ProjetoDoisHospedagem.AssemblyInfo.cs
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\obj\Debug\net8.0\ProjetoDoisHospedagem.csproj.CoreCompileInputs.cache
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\obj\Debug\net8.0\ProjetoDoisHospedagem.sourcelink.json
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\obj\Debug\net8.0\ProjetoDoisHospedagem.dll
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\obj\Debug\net8.0\refint\ProjetoDoisHospedagem.dll
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\obj\Debug\net8.0\ProjetoDoisHospedagem.pdb
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\obj\Debug\net8.0\ProjetoDoisHospedagem.genruntimeconfig.cache
+C:\Users\Moura\OneDrive\Desktop\C#\Curso Avanade\ProjetosBootcamp\ProjetoDoisHospedagem\trilha-net-explorando-desafio\ProjetoDoisHospedagem\obj\Debug\net8.0\ref\ProjetoDoisHospedagem.dll
